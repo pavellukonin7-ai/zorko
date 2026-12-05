@@ -262,13 +262,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media(max-width:1000px){.grid4,.prices{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.hero-grid{grid-template-columns:1fr}.mock{display:none}}
 @media(max-width:700px){.menu{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:var(--bg2);padding:24px;border-bottom:1px solid var(--line)}.menu.open{display:flex}.burger{display:block}.nav .btn{display:none}
 .grid4,.prices,.pgrid,.steps,.contact{grid-template-columns:1fr}.contact{padding:30px}section{padding:70px 0}.stats{gap:24px}}
+.menu-cta{display:none}
+.cta-card{display:flex;flex-direction:column;gap:20px;justify-content:center;background:rgba(11,13,18,.6);border:1px solid var(--line);border-radius:22px;padding:34px}
+.cta-card h3{font-size:22px}
+.cta-pts{list-style:none;display:flex;flex-direction:column;gap:10px;color:var(--mut)}
+.cta-pts li{padding-left:28px;position:relative}.cta-pts li:before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:800}
+.cta-btns{display:flex;gap:12px;flex-wrap:wrap}
+footer a{color:var(--txt);text-decoration:underline}
+@media(max-width:700px){.menu.open .menu-cta{display:block;color:var(--acc)}.cta-card{padding:24px}}
 </style>
 </head>
 <body>
 <header id="hdr"><div class="wrap nav">
   <a href="/" class="logo"><span class="eye"></span>Зорко</a>
-  <nav class="menu" id="menu"><a href="#services">Услуги</a><a href="#process">Как работаем</a><a href="#works">Работы</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a><a href="#contact">Контакты</a></nav>
-  <a href="#contact" class="btn btn-acc">Обсудить проект</a>
+  <nav class="menu" id="menu"><a href="#services">Услуги</a><a href="#process">Как работаем</a><a href="#works">Работы</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a><a href="#contact">Контакты</a><a href="/zayavka/?from=home-menu" class="menu-cta">Оставить заявку</a></nav>
+  <a href="/zayavka/?from=home-header" class="btn btn-acc">Оставить заявку</a>
   <button class="burger" id="burger" aria-label="Меню">☰</button>
 </div></header>
 
@@ -277,7 +285,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <span class="tag">Веб-студия для малого бизнеса</span>
     <h1>Сайты, которые <em>замечают</em> клиенты</h1>
     <p>Делаем лендинги и сайты для кафе, салонов, мастеров и экспертов. Используем ИИ, поэтому быстрее и дешевле классических агентств, а каждый экран проверяем вручную.</p>
-    <div class="hero-cta"><a href="#works" class="btn btn-acc">Смотреть работы →</a><a href="#prices" class="btn btn-ghost">Узнать цены</a></div>
+    <div class="hero-cta"><a href="/zayavka/?from=home-hero" class="btn btn-acc">Оставить заявку →</a><a href="#works" class="btn btn-ghost">Смотреть работы</a><a href="#prices" class="btn btn-ghost">Узнать цены</a></div>
     <div class="stats"><div><b>от 3 дней</b><span>до запуска лендинга</span></div><div><b>100%</b><span>адаптив под телефон</span></div><div><b>онлайн</b><span>работаем из любой страны</span></div></div>
   </div>
   <div class="mock"><div class="bar"><i></i><i></i><i></i></div><div class="scr"><div class="l a"></div><div class="l" style="width:85%"></div><div class="l" style="width:70%"></div><div class="l" style="width:40%;background:var(--acc);height:30px;border-radius:10px;margin-top:8px"></div><div class="row"><div></div><div></div><div></div></div></div></div>
@@ -317,10 +325,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <section id="prices" style="background:var(--bg2)"><div class="wrap">
   <span class="tag reveal">Цены</span><h2 class="reveal">Стартовые цены</h2><p class="sub reveal">Итоговая стоимость зависит от объёма и сложности. Точную цену назовём после короткого брифа, бесплатно.</p>
   <div class="prices">
-    <div class="price reveal"><h3>Доработка</h3><p class="for">Правки, новые блоки, ускорение, перенос</p><div class="sum">от 3 000 <small>₽</small></div><div class="days">от 1 дня</div><ul><li>Аудит текущего сайта</li><li>Исправление ошибок и формы</li><li>Новые блоки в вашем стиле</li><li>Оптимизация под телефон</li></ul><a href="#contact" class="btn btn-ghost">Заказать</a></div>
-    <div class="price reveal"><h3>Сайт-визитка</h3><p class="for">Мастерам, специалистам, небольшим точкам</p><div class="sum">от 12 000 <small>₽</small></div><div class="days">2–5 дней</div><ul><li>До 5 блоков</li><li>Адаптивный дизайн</li><li>Форма заявки в Telegram</li><li>Карта и контакты</li><li>Подключение домена</li></ul><a href="#contact" class="btn btn-ghost">Заказать</a></div>
-    <div class="price hot reveal"><h3>Лендинг</h3><p class="for">Для заявок с рекламы и соцсетей</p><div class="sum">от 20 000 <small>₽</small></div><div class="days">3–7 дней</div><ul><li>До 10 блоков, свой дизайн</li><li>Продающие тексты</li><li>Квиз, калькулятор или запись</li><li>Яндекс Метрика и цели</li><li>2 недели правок бесплатно</li></ul><a href="#contact" class="btn btn-acc">Заказать</a></div>
-    <div class="price reveal"><h3>Многостраничный</h3><p class="for">Компаниям с несколькими услугами</p><div class="sum">от 45 000 <small>₽</small></div><div class="days">2–4 недели</div><ul><li>До 10 страниц</li><li>Каталог услуг или товаров</li><li>Базовое SEO</li><li>Блог или новости</li><li>Обучение управлению сайтом</li></ul><a href="#contact" class="btn btn-ghost">Заказать</a></div>
+    <div class="price reveal"><h3>Доработка</h3><p class="for">Правки, новые блоки, ускорение, перенос</p><div class="sum">от 3 000 <small>₽</small></div><div class="days">от 1 дня</div><ul><li>Аудит текущего сайта</li><li>Исправление ошибок и формы</li><li>Новые блоки в вашем стиле</li><li>Оптимизация под телефон</li></ul><a href="/zayavka/?from=price-dorabotka" class="btn btn-ghost">Заказать</a></div>
+    <div class="price reveal"><h3>Сайт-визитка</h3><p class="for">Мастерам, специалистам, небольшим точкам</p><div class="sum">от 12 000 <small>₽</small></div><div class="days">2–5 дней</div><ul><li>До 5 блоков</li><li>Адаптивный дизайн</li><li>Форма заявки в Telegram</li><li>Карта и контакты</li><li>Подключение домена</li></ul><a href="/zayavka/?from=price-vizitka" class="btn btn-ghost">Заказать</a></div>
+    <div class="price hot reveal"><h3>Лендинг</h3><p class="for">Для заявок с рекламы и соцсетей</p><div class="sum">от 20 000 <small>₽</small></div><div class="days">3–7 дней</div><ul><li>До 10 блоков, свой дизайн</li><li>Продающие тексты</li><li>Квиз, калькулятор или запись</li><li>Яндекс Метрика и цели</li><li>2 недели правок бесплатно</li></ul><a href="/zayavka/?from=price-lending" class="btn btn-acc">Заказать</a></div>
+    <div class="price reveal"><h3>Многостраничный</h3><p class="for">Компаниям с несколькими услугами</p><div class="sum">от 45 000 <small>₽</small></div><div class="days">2–4 недели</div><ul><li>До 10 страниц</li><li>Каталог услуг или товаров</li><li>Базовое SEO</li><li>Блог или новости</li><li>Обучение управлению сайтом</li></ul><a href="/zayavka/?from=price-multipage" class="btn btn-ghost">Заказать</a></div>
   </div>
   <p class="note">Работаем с клиентами из любой страны. Возможна оплата в евро по договорённости. Домен и хостинг оплачиваются отдельно (обычно несколько тысяч рублей в год).</p>
 </div></section>
@@ -347,25 +355,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <div class="way"><span style="font-size:24px">✉️</span><div><b><a href="mailto:pashalukonin7@yandex.ru">pashalukonin7@yandex.ru</a></b></div></div>
       </div>
     </div>
-    <form id="f" novalidate>
-      <input placeholder="Ваше имя" required>
-      <input placeholder="Telegram или телефон" required>
-      <select><option>Что нужно?</option><option>Лендинг</option><option>Сайт-визитка</option><option>Многостраничный сайт</option><option>Доработка</option></select>
-      <textarea rows="4" placeholder="Коротко о бизнесе и задаче"></textarea>
-      <button class="btn btn-acc" type="submit">Отправить заявку</button>
-      <div class="ok" id="ok">Спасибо! Это демо-форма: заявка никуда не отправляется. Подключим к Telegram при запуске.</div>
-    </form>
+    <div class="cta-card">
+      <h3>Структура и цена за 1 день — бесплатно</h3>
+      <ul class="cta-pts"><li>Ответим в течение дня, без звонков и спама</li><li>Форма займёт меньше минуты</li><li>Можно сразу получить разбор в Telegram</li></ul>
+      <div class="cta-btns"><a href="/zayavka/?from=home-contact" class="btn btn-acc">Оставить заявку →</a><a href="https://t.me/LPasha_3" class="btn btn-ghost">Написать в Telegram</a></div>
+    </div>
   </div>
 </div></section>
 
-<footer><div class="wrap"><span>© 2026 Зорко — веб-студия</span><span>Сайты, которые замечают клиенты</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Зорко — веб-студия</span><span><a href="/zayavka/?from=home-footer">Оставить заявку</a> · Сайты, которые замечают клиенты</span></div></footer>
 
 <script>
 const h=document.getElementById('hdr');addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>20));
 document.getElementById('burger').onclick=()=>document.getElementById('menu').classList.toggle('open');
 document.querySelectorAll('#menu a').forEach(a=>a.onclick=()=>document.getElementById('menu').classList.remove('open'));
 document.querySelectorAll('.q button').forEach(b=>b.onclick=()=>{const q=b.parentElement,a=q.querySelector('.a');q.classList.toggle('open');a.style.maxHeight=q.classList.contains('open')?a.scrollHeight+'px':0});
-document.getElementById('f').onsubmit=e=>{e.preventDefault();document.getElementById('ok').style.display='block'};
+try{const q=new URLSearchParams(location.search);['utm_source','utm_medium','utm_campaign'].forEach(k=>{const v=q.get(k);if(v)sessionStorage.setItem(k,v)})}catch(e){}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
